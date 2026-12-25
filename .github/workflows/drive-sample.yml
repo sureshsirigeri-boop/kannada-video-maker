@@ -1,0 +1,27 @@
+name: Drive sample for Zapier
+# Puts a robot-voice test video in the Drive folder so the Zap's fields can be mapped. Not for publishing.
+on: workflow_dispatch
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - run: pip install -r requirements.txt
+      - run: python pipeline/make_video.py --day 2 --tts espeak
+      - run: |
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path("out/day-002/metadata.json"); m = json.loads(p.read_text())
+          m["title"] = "TEST sample (robot voice) - delete me"
+          p.write_text(json.dumps(m, ensure_ascii=False, indent=2))
+          PY
+          python pipeline/upload.py out/day-002 --via drive

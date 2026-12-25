@@ -1,0 +1,220 @@
+{
+  "day": 3,
+  "format": "long",
+  "title": "Candlestick Chart ಓದೋದು ಹೇಗೆ? | Complete Beginners Guide in Kannada | Day 3",
+  "thumbnail_text": "CANDLE ಓದೋದು ಕಲಿಯಿರಿ · 10 ನಿಮಿಷ",
+  "description": "ಕ್ಯಾಂಡಲ್‌ಸ್ಟಿಕ್ ಚಾರ್ಟ್ ನೋಡಿದ್ರೆ ಗೊಂದಲ ಆಗುತ್ತಾ? ಈ ವಿಡಿಯೋದಲ್ಲಿ ಓಪನ್, ಹೈ, ಲೋ, ಕ್ಲೋಸ್, ಬಾಡಿ, ವಿಕ್, ಹಸಿರು ಮತ್ತು ಕೆಂಪು ಕ್ಯಾಂಡಲ್, ಟೈಮ್‌ಫ್ರೇಮ್ ಎಲ್ಲವನ್ನೂ ಶೂನ್ಯದಿಂದ ಕಲಿಯೋಣ.\nHow to read candlestick charts for complete beginners, in Kannada: OHLC, body, wicks, colours, timeframes and how to read a group of candles.\n0:00 Intro · 0:45 ಚಾರ್ಟ್ ಅಂದ್ರೆ ಏನು · 1:45 OHLC · 3:15 ಬಾಡಿ ಮತ್ತು ವಿಕ್ · 5:00 ಟೈಮ್‌ಫ್ರೇಮ್ · 6:15 ಕ್ಯಾಂಡಲ್ ಕಥೆ ಹೇಳುತ್ತೆ · 8:00 ತಪ್ಪುಗಳು · 9:00 ಸಾರಾಂಶ\n#KannadaTrading #Candlestick #CandlestickChart #TradingForBeginners #ShareMarketKannada #TechnicalAnalysis",
+  "tags": [
+    "candlestick chart in kannada",
+    "how to read candlestick",
+    "candlestick basics kannada",
+    "OHLC explained",
+    "trading for beginners kannada",
+    "technical analysis kannada",
+    "share market kannada",
+    "price action kannada",
+    "japanese candlestick",
+    "ಕ್ಯಾಂಡಲ್‌ಸ್ಟಿಕ್ ಚಾರ್ಟ್"
+  ],
+  "segments": [
+    {
+      "text": "ಈ ಚಾರ್ಟ್ ನೋಡಿ. ನೂರಾರು ಕೆಂಪು, ಹಸಿರು ಕಡ್ಡಿಗಳು. ಮೊದಲ ಬಾರಿ ನೋಡಿದಾಗ ನನಗೂ ಏನೂ ಅರ್ಥ ಆಗಿರಲಿಲ್ಲ.",
+      "section": "Hook",
+      "on_screen": "ಒಂದು ಕ್ಯಾಂಡಲ್ = ಒಂದು ಕಥೆ",
+      "broll_query": "zoom messy chart hundreds"
+    },
+    {
+      "text": "ಆದರೆ ಇವತ್ತಿನ ವಿಡಿಯೋ ಮುಗಿಯೋ ಹೊತ್ತಿಗೆ, ಪ್ರತಿಯೊಂದು ಕ್ಯಾಂಡಲ್ ಏನು ಹೇಳ್ತಿದೆ ಅಂತ ನೀವೇ ಓದ್ತೀರಿ. ಶುರು ಮಾಡೋಣ.",
+      "section": "Hook",
+      "on_screen": "",
+      "broll_query": "zoom messy chart hundreds"
+    },
+    {
+      "text": "ಚಾರ್ಟ್ ಅಂದ್ರೆ ಬೆಲೆಯ ಇತಿಹಾಸ. ಸಮಯ ಕಳೆದಂತೆ ಬೆಲೆ ಹೇಗೆ ಬದಲಾಯಿತು ಅಂತ ತೋರಿಸುತ್ತೆ.",
+      "section": "What a price chart is",
+      "on_screen": "",
+      "broll_query": "chart morphing candlestick chart"
+    },
+    {
+      "text": "ಲೈನ್ ಚಾರ್ಟ್ ಪ್ರತಿ ದಿನದ ಕೊನೆಯ ಬೆಲೆಯನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತೆ. ಆದರೆ ಕ್ಯಾಂಡಲ್‌ಸ್ಟಿಕ್ ಚಾರ್ಟ್ ಇನ್ನೂ ಜಾಸ್ತಿ ಮಾಹಿತಿ ಕೊಡುತ್ತೆ. ಅದಕ್ಕೆ ಹೆಚ್ಚಿನ ಟ್ರೇಡರ್‌ಗಳು ಇದನ್ನೇ ಬಳಸ್ತಾರೆ.",
+      "section": "What a price chart is",
+      "on_screen": "",
+      "broll_query": "chart morphing candlestick chart"
+    },
+    {
+      "text": "ಈ ಚಾರ್ಟ್ ಜಪಾನ್‌ನಲ್ಲಿ ಹುಟ್ಟಿದ್ದು. ಅಲ್ಲಿ ಅಕ್ಕಿ ವ್ಯಾಪಾರಿಗಳು ಬೆಲೆ ಗುರುತಿಸೋಕೆ ಇದನ್ನು ಬಳಸ್ತಿದ್ರು.",
+      "section": "What a price chart is",
+      "on_screen": "",
+      "broll_query": "chart morphing candlestick chart"
+    },
+    {
+      "text": "ಪ್ರತಿ ಕ್ಯಾಂಡಲ್ ನಾಲ್ಕು ಬೆಲೆಗಳನ್ನು ತೋರಿಸುತ್ತೆ. ಇದನ್ನು ಓ ಎಚ್ ಎಲ್ ಸಿ ಅಂತಾರೆ.",
+      "section": "OHLC: the four prices",
+      "on_screen": "",
+      "broll_query": "large green candle four"
+    },
+    {
+      "text": "ಓಪನ್. ಆ ಸಮಯದ ಶುರುವಿನಲ್ಲಿ ಇದ್ದ ಬೆಲೆ.",
+      "section": "OHLC: the four prices",
+      "on_screen": "",
+      "broll_query": "large green candle four"
+    },
+    {
+      "text": "ಹೈ. ಆ ಸಮಯದಲ್ಲಿ ಬೆಲೆ ಹೋದ ಅತಿ ಎತ್ತರದ ಮಟ್ಟ.",
+      "section": "OHLC: the four prices",
+      "on_screen": "",
+      "broll_query": "large green candle four"
+    },
+    {
+      "text": "ಲೋ. ಆ ಸಮಯದಲ್ಲಿ ಬೆಲೆ ಇಳಿದ ಅತಿ ಕೆಳಗಿನ ಮಟ್ಟ.",
+      "section": "OHLC: the four prices",
+      "on_screen": "",
+      "broll_query": "large green candle four"
+    },
+    {
+      "text": "ಕ್ಲೋಸ್. ಆ ಸಮಯ ಮುಗಿದಾಗ ಇದ್ದ ಕೊನೆಯ ಬೆಲೆ.",
+      "section": "OHLC: the four prices",
+      "on_screen": "",
+      "broll_query": "large green candle four"
+    },
+    {
+      "text": "ಒಂದು ಉದಾಹರಣೆ ನೋಡೋಣ. ಒಂದು ಷೇರು ಬೆಳಿಗ್ಗೆ ನೂರು ರೂಪಾಯಿಗೆ ಓಪನ್ ಆಯ್ತು. ದಿನದಲ್ಲಿ ನೂರಾ ಹತ್ತು ರೂಪಾಯಿವರೆಗೂ ಹೋಯ್ತು. ತೊಂಬತ್ತೈದು ರೂಪಾಯಿವರೆಗೂ ಇಳೀತು. ಕೊನೆಗೆ ನೂರಾ ಆರು ರೂಪಾಯಿಗೆ ಕ್ಲೋಸ್ ಆಯ್ತು. ಈ ನಾಲ್ಕೂ ಬೆಲೆ ಸೇರಿ ಒಂದು ಕ್ಯಾಂಡಲ್ ಆಗುತ್ತೆ.",
+      "section": "OHLC: the four prices",
+      "on_screen": "",
+      "broll_query": "large green candle four"
+    },
+    {
+      "text": "ಕ್ಯಾಂಡಲ್‌ನಲ್ಲಿ ಎರಡು ಭಾಗ ಇದೆ. ಬಾಡಿ ಮತ್ತು ವಿಕ್.",
+      "section": "Body and wicks",
+      "on_screen": "",
+      "broll_query": "candle split labelled parts"
+    },
+    {
+      "text": "ಬಾಡಿ ಅಂದ್ರೆ ದಪ್ಪದ ಭಾಗ. ಇದು ಓಪನ್ ಮತ್ತು ಕ್ಲೋಸ್ ನಡುವಿನ ಅಂತರ.",
+      "section": "Body and wicks",
+      "on_screen": "",
+      "broll_query": "candle split labelled parts"
+    },
+    {
+      "text": "ವಿಕ್ ಅಂದ್ರೆ ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ ಇರೋ ತೆಳ್ಳಗಿನ ಗೆರೆ. ಇದಕ್ಕೆ ಶ್ಯಾಡೋ ಅಂತಲೂ ಹೇಳ್ತಾರೆ. ಬೆಲೆ ಅಲ್ಲಿವರೆಗೂ ಹೋಗಿತ್ತು, ಆದರೆ ಅಲ್ಲಿ ಉಳಿಯಲಿಲ್ಲ ಅಂತ ಇದು ತೋರಿಸುತ್ತೆ.",
+      "section": "Body and wicks",
+      "on_screen": "",
+      "broll_query": "candle split labelled parts"
+    },
+    {
+      "text": "ಈಗ ಬಣ್ಣ. ಕ್ಲೋಸ್ ಬೆಲೆ ಓಪನ್‌ಗಿಂತ ಜಾಸ್ತಿ ಇದ್ರೆ, ಹಸಿರು ಕ್ಯಾಂಡಲ್. ಅಂದ್ರೆ ಬೆಲೆ ಏರಿದೆ. ಇದಕ್ಕೆ ಬುಲ್ಲಿಷ್ ಕ್ಯಾಂಡಲ್ ಅಂತಾರೆ.",
+      "section": "Body and wicks",
+      "on_screen": "",
+      "broll_query": "green candle next candle"
+    },
+    {
+      "text": "ಕ್ಲೋಸ್ ಬೆಲೆ ಓಪನ್‌ಗಿಂತ ಕಡಿಮೆ ಇದ್ರೆ, ಕೆಂಪು ಕ್ಯಾಂಡಲ್. ಅಂದ್ರೆ ಬೆಲೆ ಇಳಿದಿದೆ. ಇದಕ್ಕೆ ಬೇರಿಷ್ ಕ್ಯಾಂಡಲ್ ಅಂತಾರೆ.",
+      "section": "Body and wicks",
+      "on_screen": "",
+      "broll_query": "green candle next candle"
+    },
+    {
+      "text": "ನೆನಪಿಡಿ. ಹಸಿರು ಕ್ಯಾಂಡಲ್‌ನಲ್ಲಿ ಓಪನ್ ಕೆಳಗೆ, ಕ್ಲೋಸ್ ಮೇಲೆ. ಕೆಂಪು ಕ್ಯಾಂಡಲ್‌ನಲ್ಲಿ ಓಪನ್ ಮೇಲೆ, ಕ್ಲೋಸ್ ಕೆಳಗೆ.",
+      "section": "Body and wicks",
+      "on_screen": "",
+      "broll_query": "green candle next candle"
+    },
+    {
+      "text": "ಪ್ರತಿ ಕ್ಯಾಂಡಲ್ ಒಂದು ನಿರ್ದಿಷ್ಟ ಸಮಯವನ್ನು ತೋರಿಸುತ್ತೆ. ಇದನ್ನು ಟೈಮ್‌ಫ್ರೇಮ್ ಅಂತಾರೆ.",
+      "section": "Timeframes",
+      "on_screen": "",
+      "broll_query": "tradingview screen recording clicking"
+    },
+    {
+      "text": "ಐದು ನಿಮಿಷದ ಚಾರ್ಟ್‌ನಲ್ಲಿ, ಒಂದು ಕ್ಯಾಂಡಲ್ ಅಂದ್ರೆ ಐದು ನಿಮಿಷ. ಒಂದು ಗಂಟೆಯ ಚಾರ್ಟ್‌ನಲ್ಲಿ, ಒಂದು ಕ್ಯಾಂಡಲ್ ಅಂದ್ರೆ ಒಂದು ಗಂಟೆ. ಡೈಲಿ ಚಾರ್ಟ್‌ನಲ್ಲಿ, ಒಂದು ಕ್ಯಾಂಡಲ್ ಅಂದ್ರೆ ಒಂದು ಪೂರ್ತಿ ದಿನ.",
+      "section": "Timeframes",
+      "on_screen": "",
+      "broll_query": "tradingview screen recording clicking"
+    },
+    {
+      "text": "ಚಿಕ್ಕ ಟೈಮ್‌ಫ್ರೇಮ್‌ನಲ್ಲಿ ಶಬ್ದ ಜಾಸ್ತಿ, ಅಂದ್ರೆ ಸುಳ್ಳು ಚಲನೆ ಜಾಸ್ತಿ. ದೊಡ್ಡ ಟೈಮ್‌ಫ್ರೇಮ್ ಹೆಚ್ಚು ಸ್ಪಷ್ಟ. ಹೊಸಬರು ಮೊದಲು ಡೈಲಿ ಅಥವಾ ನಾಲ್ಕು ಗಂಟೆಯ ಚಾರ್ಟ್‌ನಿಂದ ಶುರು ಮಾಡೋದು ಒಳ್ಳೇದು.",
+      "section": "Timeframes",
+      "on_screen": "",
+      "broll_query": "tradingview screen recording clicking"
+    },
+    {
+      "text": "ಈಗ ಅತಿ ಮುಖ್ಯ ವಿಷಯ. ಕ್ಯಾಂಡಲ್ ಆಕಾರದಿಂದ, ಖರೀದಿದಾರರು ಗೆದ್ರಾ, ಮಾರಾಟಗಾರರು ಗೆದ್ರಾ ಅಂತ ತಿಳಿಯಬಹುದು.",
+      "section": "What a candle tells you",
+      "on_screen": "",
+      "broll_query": "four example candles side"
+    },
+    {
+      "text": "ದೊಡ್ಡ ಹಸಿರು ಬಾಡಿ, ಚಿಕ್ಕ ವಿಕ್. ಖರೀದಿದಾರರು ಪೂರ್ತಿ ಸಮಯ ಕಂಟ್ರೋಲ್‌ನಲ್ಲಿ ಇದ್ರು. ಬಲವಾದ ಏರಿಕೆ.",
+      "section": "What a candle tells you",
+      "on_screen": "",
+      "broll_query": "four example candles side"
+    },
+    {
+      "text": "ದೊಡ್ಡ ಕೆಂಪು ಬಾಡಿ, ಚಿಕ್ಕ ವಿಕ್. ಮಾರಾಟಗಾರರು ಕಂಟ್ರೋಲ್‌ನಲ್ಲಿ ಇದ್ರು. ಬಲವಾದ ಇಳಿಕೆ.",
+      "section": "What a candle tells you",
+      "on_screen": "",
+      "broll_query": "four example candles side"
+    },
+    {
+      "text": "ಚಿಕ್ಕ ಬಾಡಿ, ಉದ್ದ ವಿಕ್‌ಗಳು. ಎರಡೂ ಕಡೆ ಜಗಳ ಆಯ್ತು, ಆದರೆ ಯಾರೂ ಗೆಲ್ಲಲಿಲ್ಲ. ಇದು ಗೊಂದಲದ ಸೂಚನೆ.",
+      "section": "What a candle tells you",
+      "on_screen": "",
+      "broll_query": "four example candles side"
+    },
+    {
+      "text": "ಕೆಳಗೆ ಉದ್ದ ವಿಕ್. ಬೆಲೆ ಕೆಳಗೆ ಹೋಯ್ತು, ಆದರೆ ಖರೀದಿದಾರರು ಅದನ್ನು ಮತ್ತೆ ಮೇಲೆ ತಳ್ಳಿದ್ರು. ಮೇಲೆ ಉದ್ದ ವಿಕ್ ಇದ್ರೆ, ಅದಕ್ಕೆ ವಿರುದ್ಧ. ಮಾರಾಟಗಾರರು ಬೆಲೆಯನ್ನು ಕೆಳಗೆ ತಳ್ಳಿದ್ರು.",
+      "section": "What a candle tells you",
+      "on_screen": "",
+      "broll_query": "four example candles side"
+    },
+    {
+      "text": "ಒಂದು ಕ್ಯಾಂಡಲ್‌ಗಿಂತ, ಕ್ಯಾಂಡಲ್‌ಗಳ ಗುಂಪು ಹೆಚ್ಚು ಹೇಳುತ್ತೆ. ಸತತ ದೊಡ್ಡ ಹಸಿರು ಕ್ಯಾಂಡಲ್‌ಗಳ ನಂತರ ಚಿಕ್ಕ ಕ್ಯಾಂಡಲ್‌ಗಳು ಬಂದ್ರೆ, ಏರಿಕೆಯ ಶಕ್ತಿ ಕಡಿಮೆ ಆಗ್ತಿದೆ ಅಂತ ಅರ್ಥ.",
+      "section": "What a candle tells you",
+      "on_screen": "",
+      "broll_query": "sequence five candles rising"
+    },
+    {
+      "text": "ಹೊಸಬರು ಮಾಡೋ ಮೂರು ತಪ್ಪುಗಳು.",
+      "section": "Beginner mistakes",
+      "on_screen": "",
+      "broll_query": "icons next mistake"
+    },
+    {
+      "text": "ಒಂದು. ಕ್ಯಾಂಡಲ್ ಕ್ಲೋಸ್ ಆಗೋಕೆ ಮುಂಚೆನೇ ನಿರ್ಧಾರ ತಗೊಳ್ಳೋದು. ಕ್ಯಾಂಡಲ್ ಕ್ಲೋಸ್ ಆಗೋವರೆಗೂ ಅದು ಬದಲಾಗಬಹುದು.",
+      "section": "Beginner mistakes",
+      "on_screen": "",
+      "broll_query": "icons next mistake"
+    },
+    {
+      "text": "ಎರಡು. ಒಂದೇ ಕ್ಯಾಂಡಲ್ ನೋಡಿ ಟ್ರೇಡ್ ತಗೊಳ್ಳೋದು. ಯಾವಾಗಲೂ ಹಿಂದಿನ ಕ್ಯಾಂಡಲ್‌ಗಳು ಮತ್ತು ಟ್ರೆಂಡ್ ನೋಡಿ.",
+      "section": "Beginner mistakes",
+      "on_screen": "",
+      "broll_query": "icons next mistake"
+    },
+    {
+      "text": "ಮೂರು. ಐದು ನಿಮಿಷದ ಚಾರ್ಟ್‌ನಿಂದ ಶುರು ಮಾಡೋದು. ಮೊದಲು ದೊಡ್ಡ ಟೈಮ್‌ಫ್ರೇಮ್‌ನಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡಿ.",
+      "section": "Beginner mistakes",
+      "on_screen": "",
+      "broll_query": "icons next mistake"
+    },
+    {
+      "text": "ಸಾರಾಂಶ. ಪ್ರತಿ ಕ್ಯಾಂಡಲ್‌ನಲ್ಲಿ ಓಪನ್, ಹೈ, ಲೋ, ಕ್ಲೋಸ್ ಇರುತ್ತೆ. ಬಾಡಿ ಓಪನ್ ಮತ್ತು ಕ್ಲೋಸ್ ತೋರಿಸುತ್ತೆ. ವಿಕ್ ಹೈ ಮತ್ತು ಲೋ ತೋರಿಸುತ್ತೆ. ಹಸಿರು ಅಂದ್ರೆ ಏರಿಕೆ, ಕೆಂಪು ಅಂದ್ರೆ ಇಳಿಕೆ.",
+      "section": "Recap and CTA",
+      "on_screen": "",
+      "broll_query": "slide summary ohlc body"
+    },
+    {
+      "text": "ಇವತ್ತಿನ ಹೋಮ್‌ವರ್ಕ್. ಟ್ರೇಡಿಂಗ್‌ವ್ಯೂ ಓಪನ್ ಮಾಡಿ, ನಿಮಗೆ ಇಷ್ಟವಾದ ಒಂದು ಷೇರಿನ ಡೈಲಿ ಚಾರ್ಟ್ ನೋಡಿ. ಕೊನೆಯ ಹತ್ತು ಕ್ಯಾಂಡಲ್‌ಗಳು ಏನು ಹೇಳ್ತಿವೆ ಅಂತ ಕಮೆಂಟ್‌ನಲ್ಲಿ ಬರೆಯಿರಿ.",
+      "section": "Recap and CTA",
+      "on_screen": "",
+      "broll_query": "slide summary ohlc body"
+    },
+    {
+      "text": "ನಾಳೆ, ನೀವು ನಿಜವಾಗಿ ತಿಳಿಯಬೇಕಾದ ಹತ್ತು ಕ್ಯಾಂಡಲ್‌ಸ್ಟಿಕ್ ಪ್ಯಾಟರ್ನ್‌ಗಳು. ಆ ವಿಡಿಯೋ ಮಿಸ್ ಮಾಡ್ಬೇಡಿ. ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ, ಬೆಲ್ ಐಕಾನ್ ಒತ್ತಿ. ಧನ್ಯವಾದಗಳು.",
+      "section": "Recap and CTA",
+      "on_screen": "",
+      "broll_query": "slide summary ohlc body"
+    }
+  ],
+  "publish_date": "2026-12-15"
+}

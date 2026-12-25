@@ -1,0 +1,152 @@
+name: Daily video
+
+# Public repo: free 4-core machines with unlimited minutes. Suri's voice sample is stored only encrypted
+# (voice/ref.wav.enc, key in the VOICE_KEY secret). Voice pieces and test videos are passed between jobs
+# encrypted, so nothing downloadable from this public page contains the voice or an unpublished video.
+
+on:
+  schedule:
+    - cron: "30 12 * * *"   # 6:00 PM IST: builds and uploads TOMORROW's video as private
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Day number to build (blank = tomorrow's)"
+        required: false
+      upload:
+        description: "Upload to YouTube as private? (off = keep an encrypted copy for testing)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency: daily-video
+
+env:
+  TZ: Asia/Kolkata
+
+jobs:
+  plan:
+    if: github.event_name == 'workflow_dispatch' || vars.PIPELINE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    outputs:
+      day: ${{ steps.pick.outputs.day }}
+      skip: ${{ steps.pick.outputs.skip }}
+      shards: ${{ steps.pick.outputs.shards }}
+      of: ${{ steps.pick.outputs.of }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick the script and split the voice work
+        id: pick
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os, pathlib, sys
+          out = open(os.environ["GITHUB_OUTPUT"], "a")
+          day = "${{ inputs.day }}".strip()
+          tomorrow = (dt.date.today() + dt.timedelta(days=1)).isoformat()
+          for p in sorted(pathlib.Path("content").glob("day-*.json")):
+              d = json.loads(p.read_text(encoding="utf-8"))
+              if (day and str(d["day"]) == day) or (not day and d.get("publish_date") == tomorrow):
+                  pub = pathlib.Path("published") / f"day-{d['day']:03d}"
+                  if not day and ((pub / "youtube.json").exists() or (pub / "drive.json").exists()):
+                      print("Already uploaded"); out.write("skip=true\nday=0\nshards=[0]\nof=1\n"); sys.exit(0)
+                  n = min(len(d["segments"]), int(os.environ.get("MAX_JOBS") or 16))
+                  out.write(f"day={d['day']}\nskip=false\nshards={json.dumps(list(range(n)))}\nof={n}\n")
+                  print(f"Day {d['day']}: {len(d['segments'])} paragraphs over {n} parallel jobs"); sys.exit(0)
+          sys.exit(f"No script for {day or tomorrow}. Add content/day-NNN.json.")
+          PY
+        env:
+          MAX_JOBS: ${{ vars.MAX_JOBS }}
+
+  voice:
+    needs: plan
+    if: needs.plan.outputs.skip == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      VOICE_KEY: ${{ secrets.VOICE_KEY }}
+      TTS_STEPS: ${{ vars.TTS_STEPS || '16' }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+      - name: Python packages (versions IndicF5 needs; newer transformers breaks it)
+        run: |
+          pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+          pip install git+https://github.com/ai4bharat/IndicF5.git "transformers==4.49.0" "huggingface_hub<1.0" "accelerate<1.5" "numpy<2" \
+            torch==2.5.1 torchaudio==2.5.1 --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Cache the voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: indicf5-v1
+      - name: Unlock the voice sample
+        run: |
+          test -n "$VOICE_KEY" || { echo "VOICE_KEY secret is missing"; exit 1; }
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in voice/ref.wav.enc -out voice/ref.wav -pass env:VOICE_KEY
+      - name: Voice my share of the paragraphs
+        run: python pipeline/voice_parts.py --day ${{ needs.plan.outputs.day }} --shard ${{ matrix.shard }} --of ${{ needs.plan.outputs.of }} --out parts
+      - name: Lock the voice pieces
+        run: |
+          rm -f voice/ref.wav
+          tar czf - parts | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -out parts-${{ matrix.shard }}.enc -pass env:VOICE_KEY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.shard }}
+          path: parts-${{ matrix.shard }}.enc
+          retention-days: 1
+
+  render:
+    needs: [plan, voice]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      VOICE_KEY: ${{ secrets.VOICE_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+      DRIVE_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: voice-*
+          path: enc
+          merge-multiple: true
+      - name: Unlock the voice pieces
+        run: for f in enc/*.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in "$f" -pass env:VOICE_KEY | tar xzf -; done; ls parts
+      - name: Put the video together
+        run: python pipeline/make_video.py --day ${{ needs.plan.outputs.day }} --tts indicf5 --parts parts
+      - name: Upload as PRIVATE
+        if: github.event_name == 'schedule' || inputs.upload
+        run: |
+          D=out/day-$(printf %03d ${{ needs.plan.outputs.day }})
+          python pipeline/upload.py "$D" --via ${{ vars.UPLOAD_VIA || 'drive' }} | tee "$D/upload.log"
+          mkdir -p published && cp -r "$D" published/ && rm -rf published/$(basename $D)/work published/$(basename $D)/*.mp4
+          git config user.name "video-bot" && git config user.email "video-bot@users.noreply.github.com"
+          git add published && git commit -m "Day ${{ needs.plan.outputs.day }} uploaded" && git push
+      - name: Test run - keep an encrypted copy (2 days)
+        if: github.event_name == 'workflow_dispatch' && !inputs.upload
+        run: tar czf - --exclude=work out | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -out video.enc -pass env:VOICE_KEY
+      - if: github.event_name == 'workflow_dispatch' && !inputs.upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-video-encrypted
+          path: video.enc
+          retention-days: 2

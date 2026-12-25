@@ -1,0 +1,30 @@
+name: Finish Zapier uploads
+
+# Only used when UPLOAD_VIA=drive: Zapier uploads the video, this adds tags, thumbnail and captions.
+on:
+  schedule:
+    - cron: "45 13,15,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fixup:
+    if: vars.UPLOAD_VIA != 'youtube'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: |
+          for D in published/day-*; do
+            [ -f "$D/youtube.json" ] && continue
+            python pipeline/upload.py "$D" --fixup | tee -a "$D/upload.log"
+          done
+          git config user.name "video-bot" && git config user.email "video-bot@users.noreply.github.com"
+          git add published && git commit -m "Finished Zapier uploads" && git push || true
