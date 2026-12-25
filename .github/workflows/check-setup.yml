@@ -11,3 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests && python pipeline/check_setup.py
+      - name: Switches
+        run: |
+          echo "PIPELINE_ENABLED=[${{ vars.PIPELINE_ENABLED }}] (daily schedule runs only when this is exactly true)"
+          echo "UPLOAD_VIA=[${{ vars.UPLOAD_VIA }}] (blank = drive)"
+          echo "VOICE_KEY: ${{ secrets.VOICE_KEY != '' && 'set' || 'MISSING' }}  HF_TOKEN: ${{ secrets.HF_TOKEN != '' && 'set' || 'MISSING' }}"
