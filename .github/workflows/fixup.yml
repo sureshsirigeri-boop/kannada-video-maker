@@ -27,4 +27,4 @@ jobs:
             python pipeline/upload.py "$D" --fixup | tee -a "$D/upload.log"
           done
           git config user.name "video-bot" && git config user.email "video-bot@users.noreply.github.com"
-          git add published && git commit -m "Finished Zapier uploads" && git push || true
+          git add published && git commit -m "Finished Zapier uploads" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done || true

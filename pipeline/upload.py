@@ -63,6 +63,9 @@ def set_extras(h, vid, day_dir: Path, meta):
                       headers={**h, "Content-Type": "image/jpeg"}, data=thumb.read_bytes(), timeout=120)
     print("  thumbnail:", r.status_code, "" if r.ok else r.text[:200])
     srt = day_dir / meta["captions"]
+    if not srt.exists():
+        print("  captions: none saved for this day, skipped")
+        return
     body = {"snippet": {"videoId": vid, "language": "kn", "name": "ಕನ್ನಡ", "isDraft": False}}
     files = {"metadata": ("m.json", json.dumps(body), "application/json; charset=UTF-8"),
              "media": ("c.srt", srt.read_bytes(), "application/octet-stream")}

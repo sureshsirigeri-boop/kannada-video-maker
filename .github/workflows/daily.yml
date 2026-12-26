@@ -142,7 +142,7 @@ jobs:
           python pipeline/upload.py "$D" --via ${{ vars.UPLOAD_VIA || 'drive' }} | tee "$D/upload.log"
           mkdir -p published && cp -r "$D" published/ && rm -rf published/$(basename $D)/work published/$(basename $D)/*.mp4
           git config user.name "video-bot" && git config user.email "video-bot@users.noreply.github.com"
-          git add published && git commit -m "Day ${{ needs.plan.outputs.day }} uploaded" && git push
+          git add published && git commit -m "Day ${{ needs.plan.outputs.day }} uploaded" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
       - name: Test run - keep an encrypted copy (2 days)
         if: github.event_name == 'workflow_dispatch' && !inputs.upload
         run: tar czf - --exclude=work out | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -out video.enc -pass env:VOICE_KEY
