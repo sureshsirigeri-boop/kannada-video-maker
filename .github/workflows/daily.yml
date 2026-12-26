@@ -7,6 +7,8 @@ name: Daily video
 on:
   schedule:
     - cron: "30 12 * * *"   # 6:00 PM IST: builds and uploads TOMORROW's video as private
+    - cron: "15 15 * * *"   # backups in case GitHub skips a scheduled run (does nothing if already uploaded)
+    - cron: "15 18 * * *"
   workflow_dispatch:
     inputs:
       day:
