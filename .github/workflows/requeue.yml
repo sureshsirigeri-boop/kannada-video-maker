@@ -1,0 +1,24 @@
+name: Send missed days to Zapier again
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Day numbers, space separated (e.g. 2 3 4)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  requeue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+      DRIVE_FOLDER_ID: ${{ vars.DRIVE_FOLDER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python pipeline/requeue.py ${{ inputs.days }}
+      - run: |
+          git config user.name "video-bot" && git config user.email "video-bot@users.noreply.github.com"
+          git add published && git commit -m "Sent days ${{ inputs.days }} to Zapier again" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
