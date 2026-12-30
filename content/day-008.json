@@ -1,0 +1,190 @@
+{
+  "day": 8,
+  "format": "long",
+  "title": "Leverage ಮತ್ತು Margin ಅಂದ್ರೆ ಏನು? Account ಖಾಲಿ ಆಗದೇ ಇರೋದು ಹೇಗೆ | Day 8",
+  "thumbnail_text": "LEVERAGE ಎಚ್ಚರಿಕೆ!",
+  "description": "ಲೆವರೇಜ್ ಮತ್ತು ಮಾರ್ಜಿನ್ ಅಂದ್ರೆ ಏನು, ಲೆವರೇಜ್ ಲಾಭ ನಷ್ಟ ಎರಡನ್ನೂ ಹೇಗೆ ದೊಡ್ಡದು ಮಾಡುತ್ತೆ, ಮಾರ್ಜಿನ್ ಕಾಲ್ ಮತ್ತು ಸ್ಕ್ವೇರ್ ಆಫ್ ಹೇಗೆ ಆಗುತ್ತೆ, ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿ ಬಳಸೋ ಮೂರು ನಿಯಮಗಳು.\nLeverage and margin explained simply in Kannada: how leverage magnifies both profit and loss, what a margin call is, and three rules for using leverage safely. Day 8 of 100.\n#KannadaTrading #Leverage #Margin #RiskManagement #ShareMarketKannada #TradingForBeginners",
+  "tags": [
+    "leverage in kannada",
+    "margin trading kannada",
+    "what is leverage in trading",
+    "margin call explained",
+    "leverage and margin",
+    "trading for beginners kannada",
+    "share market kannada",
+    "futures margin kannada",
+    "risk management kannada",
+    "ಲೆವರೇಜ್ ಮಾರ್ಜಿನ್"
+  ],
+  "segments": [
+    {
+      "text": "ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ಇಟ್ಟುಕೊಂಡು ಒಂದು ಲಕ್ಷದ ಟ್ರೇಡ್ ತಗೋಬಹುದು. ಕೇಳೋಕೆ ಚೆನ್ನಾಗಿದೆ ಅಲ್ವಾ?",
+      "section": "Hook",
+      "on_screen": "₹10,000 → ₹1,00,000 ಟ್ರೇಡ್?",
+      "broll_query": "leverage magnifying glass chart"
+    },
+    {
+      "text": "ಇದೇ ಲೆವರೇಜ್. ಹೊಸಬರ ಅಕೌಂಟ್ ಖಾಲಿ ಆಗೋಕೆ ಇದೇ ದೊಡ್ಡ ಕಾರಣ. ಇವತ್ತು ಇದನ್ನ ಸರಿಯಾಗಿ ಅರ್ಥ ಮಾಡ್ಕೊಳ್ಳೋಣ.",
+      "section": "Hook",
+      "on_screen": "",
+      "broll_query": "leverage magnifying glass chart"
+    },
+    {
+      "text": "ನಾನು ಎರಡು ಸಾವಿರದ ಹದಿನೇಳರಿಂದ ಮಾರ್ಕೆಟ್‌ನಲ್ಲಿದ್ದೀನಿ. ಶುರುವಿನಲ್ಲಿ ಲೆವರೇಜ್ ಬಗ್ಗೆ ನಾನೂ ತಪ್ಪು ಮಾಡಿದ್ದೀನಿ. ಅದಕ್ಕೇ ಈ ಪಾಠ ನನಗೂ ಒಂದು ರಿವಿಷನ್.",
+      "section": "Hook",
+      "on_screen": "",
+      "broll_query": "person thinking at desk"
+    },
+    {
+      "text": "ಮೊದಲು ಲೆವರೇಜ್ ಅಂದ್ರೆ ಏನು. ನಿಮ್ಮ ಹತ್ತಿರ ಇರೋ ಹಣಕ್ಕಿಂತ ದೊಡ್ಡ ಟ್ರೇಡ್ ತಗೊಳ್ಳೋಕೆ ಬ್ರೋಕರ್ ಕೊಡೋ ಸಾಲದ ಶಕ್ತಿನೇ ಲೆವರೇಜ್.",
+      "section": "What is leverage",
+      "on_screen": "ಲೆವರೇಜ್ = ದೊಡ್ಡ ಟ್ರೇಡ್, ಚಿಕ್ಕ ಹಣ",
+      "broll_query": "money multiply calculator"
+    },
+    {
+      "text": "ಉದಾಹರಣೆಗೆ ಒಂದಕ್ಕೆ ಹತ್ತು ಲೆವರೇಜ್ ಅಂದ್ರೆ, ಹತ್ತು ಸಾವಿರ ಇಟ್ರೆ ಒಂದು ಲಕ್ಷದ ಪೊಸಿಷನ್ ತಗೋಬಹುದು.",
+      "section": "What is leverage",
+      "on_screen": "1:10",
+      "broll_query": "money multiply calculator"
+    },
+    {
+      "text": "ಒಂದು ಮನೆ ಲೋನ್ ತರಹ ಯೋಚಿಸಿ. ಸ್ವಲ್ಪ ಡೌನ್ ಪೇಮೆಂಟ್ ಕೊಟ್ಟು ದೊಡ್ಡ ಮನೆ ತಗೋತೀರಿ. ಆದರೆ ಮನೆ ಬೆಲೆ ಇಳಿದ್ರೆ ನಷ್ಟ ಪೂರ್ತಿ ನಿಮ್ಮದೇ.",
+      "section": "What is leverage",
+      "on_screen": "",
+      "broll_query": "house keys loan"
+    },
+    {
+      "text": "ಈಗ ಮಾರ್ಜಿನ್. ಆ ದೊಡ್ಡ ಟ್ರೇಡ್ ತೆರೆಯೋಕೆ ಬ್ರೋಕರ್ ನಿಮ್ಮ ಅಕೌಂಟ್‌ನಲ್ಲಿ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳೋ ಹಣವೇ ಮಾರ್ಜಿನ್.",
+      "section": "What is margin",
+      "on_screen": "ಮಾರ್ಜಿನ್ = ಗ್ಯಾರಂಟಿ ಹಣ",
+      "broll_query": "margin wallet deposit"
+    },
+    {
+      "text": "ಮೇಲಿನ ಉದಾಹರಣೆಯಲ್ಲಿ ಆ ಹತ್ತು ಸಾವಿರವೇ ಮಾರ್ಜಿನ್. ಅದು ಖರ್ಚು ಅಲ್ಲ. ಟ್ರೇಡ್ ತೆರೆದಿರೋವರೆಗೂ ಲಾಕ್ ಆಗಿರೋ ಗ್ಯಾರಂಟಿ ಹಣ.",
+      "section": "What is margin",
+      "on_screen": "",
+      "broll_query": "margin wallet deposit"
+    },
+    {
+      "text": "ಲೆವರೇಜ್ ಮತ್ತು ಮಾರ್ಜಿನ್ ಒಂದೇ ನಾಣ್ಯದ ಎರಡು ಮುಖ. ಲೆವರೇಜ್ ಜಾಸ್ತಿ ಆದಷ್ಟು ಬೇಕಾಗೋ ಮಾರ್ಜಿನ್ ಕಡಿಮೆ.",
+      "section": "What is margin",
+      "on_screen": "",
+      "broll_query": "coin flip two sides"
+    },
+    {
+      "text": "ಈಗ ಮುಖ್ಯ ಭಾಗ. ಲೆವರೇಜ್ ಲಾಭವನ್ನೂ ದೊಡ್ಡದು ಮಾಡುತ್ತೆ, ನಷ್ಟವನ್ನೂ ದೊಡ್ಡದು ಮಾಡುತ್ತೆ.",
+      "section": "Profit and loss both grow",
+      "on_screen": "ಲಾಭ ×10 · ನಷ್ಟ ×10",
+      "broll_query": "green red candles profit loss"
+    },
+    {
+      "text": "ಒಂದು ಲಕ್ಷದ ಪೊಸಿಷನ್ ಐದು ಪರ್ಸೆಂಟ್ ಮೇಲೆ ಹೋದ್ರೆ, ಐದು ಸಾವಿರ ಲಾಭ. ನಿಮ್ಮ ಹತ್ತು ಸಾವಿರದ ಮೇಲೆ ಅದು ಐವತ್ತು ಪರ್ಸೆಂಟ್.",
+      "section": "Profit and loss both grow",
+      "on_screen": "+5% → +₹5,000 (+50%)",
+      "broll_query": "green red candles profit loss"
+    },
+    {
+      "text": "ಆದರೆ ಅದೇ ಪೊಸಿಷನ್ ಐದು ಪರ್ಸೆಂಟ್ ಕೆಳಗೆ ಹೋದ್ರೆ, ಐದು ಸಾವಿರ ನಷ್ಟ. ನಿಮ್ಮ ಹಣದ ಅರ್ಧ ಹೋಯ್ತು.",
+      "section": "Profit and loss both grow",
+      "on_screen": "−5% → −₹5,000 (−50%)",
+      "broll_query": "green red candles profit loss"
+    },
+    {
+      "text": "ಹತ್ತು ಪರ್ಸೆಂಟ್ ಕೆಳಗೆ ಹೋದ್ರೆ? ನಿಮ್ಮ ಪೂರ್ತಿ ಹತ್ತು ಸಾವಿರ ಖಾಲಿ. ಮಾರ್ಕೆಟ್ ಒಂದು ದಿನದಲ್ಲೇ ಇಷ್ಟು ಚಲಿಸೋದು ಅಪರೂಪ ಅಲ್ಲ.",
+      "section": "Profit and loss both grow",
+      "on_screen": "−10% → ಅಕೌಂಟ್ ಖಾಲಿ",
+      "broll_query": "green red candles profit loss"
+    },
+    {
+      "text": "ಇಲ್ಲಿ ಬರುತ್ತೆ ಮಾರ್ಜಿನ್ ಕಾಲ್. ನಷ್ಟ ಜಾಸ್ತಿ ಆಗಿ ನಿಮ್ಮ ಅಕೌಂಟ್‌ನಲ್ಲಿ ಬೇಕಾದ ಮಾರ್ಜಿನ್‌ಗಿಂತ ಕಡಿಮೆ ಹಣ ಉಳಿದ್ರೆ, ಬ್ರೋಕರ್ ಇನ್ನೂ ಹಣ ಹಾಕಿ ಅಂತ ಕೇಳ್ತಾನೆ.",
+      "section": "Margin call",
+      "on_screen": "ಮಾರ್ಜಿನ್ ಕಾಲ್",
+      "broll_query": "warning alarm phone notification"
+    },
+    {
+      "text": "ನೀವು ಹಾಕದಿದ್ರೆ, ಬ್ರೋಕರ್ ನಿಮ್ಮ ಪೊಸಿಷನ್ ಅನ್ನು ತಾನೇ ಮುಚ್ಚಿಬಿಡ್ತಾನೆ. ಇದಕ್ಕೆ ಲಿಕ್ವಿಡೇಷನ್ ಅಥವಾ ಸ್ಕ್ವೇರ್ ಆಫ್ ಅಂತಾರೆ.",
+      "section": "Margin call",
+      "on_screen": "ಆಟೋ ಸ್ಕ್ವೇರ್ ಆಫ್",
+      "broll_query": "warning alarm phone notification"
+    },
+    {
+      "text": "ಅತ್ಯಂತ ಕೆಟ್ಟ ಬೆಲೆಯಲ್ಲಿ, ನೀವು ಯೋಚಿಸೋಕೂ ಮುಂಚೆ ಇದು ಆಗಬಹುದು. ಬೆಲೆ ಆಮೇಲೆ ವಾಪಸ್ ಬಂದ್ರೂ, ನೀವು ಆಗಲೇ ಹೊರಗೆ.",
+      "section": "Margin call",
+      "on_screen": "",
+      "broll_query": "price spike then recover chart"
+    },
+    {
+      "text": "ನಮ್ಮ ಭಾರತದಲ್ಲಿ ಸೆಬಿ ಈಗ ಲೆವರೇಜ್‌ಗೆ ಮಿತಿ ಹಾಕಿದೆ. ಕ್ಯಾಶ್ ಮಾರ್ಕೆಟ್‌ನಲ್ಲಿ ಇಂಟ್ರಾಡೇಗೆ ಸಿಗೋ ಲೆವರೇಜ್ ತುಂಬಾ ಕಡಿಮೆ.",
+      "section": "Leverage in different markets",
+      "on_screen": "",
+      "broll_query": "india stock exchange building"
+    },
+    {
+      "text": "ಫ್ಯೂಚರ್ಸ್ ಮತ್ತು ಆಪ್ಷನ್ಸ್‌ನಲ್ಲಿ ಲೆವರೇಜ್ ಒಳಗೇ ಕಟ್ಟಿರುತ್ತೆ. ಚಿಕ್ಕ ಮಾರ್ಜಿನ್‌ನಲ್ಲಿ ದೊಡ್ಡ ಲಾಟ್ ಸೈಜ್.",
+      "section": "Leverage in different markets",
+      "on_screen": "F&O = ಒಳಗೇ ಲೆವರೇಜ್",
+      "broll_query": "futures contract chart"
+    },
+    {
+      "text": "ಫಾರೆಕ್ಸ್ ಮತ್ತು ಕ್ರಿಪ್ಟೋದಲ್ಲಿ ಕೆಲವು ವಿದೇಶಿ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗಳು ಒಂದಕ್ಕೆ ನೂರು, ಸಾವಿರ ಲೆವರೇಜ್ ಕೊಡ್ತೀವಿ ಅಂತಾರೆ. ಅದು ಆಕರ್ಷಣೆ ಅಲ್ಲ, ಎಚ್ಚರಿಕೆಯ ಗಂಟೆ.",
+      "section": "Leverage in different markets",
+      "on_screen": "1:1000 = ಎಚ್ಚರಿಕೆ!",
+      "broll_query": "crypto exchange screen"
+    },
+    {
+      "text": "ಯಾವುದೇ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಬಳಸೋ ಮುಂಚೆ ಅದು ನಮ್ಮ ದೇಶದ ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟಿದೆಯಾ ಅಂತ ನೀವೇ ಚೆಕ್ ಮಾಡಿ.",
+      "section": "Leverage in different markets",
+      "on_screen": "",
+      "broll_query": "india stock exchange building"
+    },
+    {
+      "text": "ಹಾಗಾದ್ರೆ ಲೆವರೇಜ್ ಬಳಸದೇ ಇರಬೇಕಾ? ಅಲ್ಲ. ಅದನ್ನ ಗೌರವದಿಂದ ಬಳಸಬೇಕು. ನಾನು ಈಗ ಪಾಲಿಸೋ ಮೂರು ನಿಯಮಗಳು ಇವು.",
+      "section": "Using leverage safely",
+      "on_screen": "ಮೂರು ನಿಯಮಗಳು",
+      "broll_query": "safety helmet shield"
+    },
+    {
+      "text": "ಒಂದು. ಲೆವರೇಜ್ ಎಷ್ಟು ಸಿಗುತ್ತೆ ಅಂತ ನೋಡಬೇಡಿ. ಒಂದು ಟ್ರೇಡ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಒಟ್ಟು ಹಣದ ಎಷ್ಟು ಪರ್ಸೆಂಟ್ ನಷ್ಟ ಆಗಬಹುದು ಅಂತ ನೋಡಿ.",
+      "section": "Using leverage safely",
+      "on_screen": "1. ರಿಸ್ಕ್ ನೋಡಿ, ಲೆವರೇಜ್ ಅಲ್ಲ",
+      "broll_query": "safety helmet shield"
+    },
+    {
+      "text": "ಎರಡು. ಪ್ರತಿ ಟ್ರೇಡ್‌ಗೂ ಸ್ಟಾಪ್ ಲಾಸ್ ಇರಲಿ. ಬ್ರೋಕರ್ ನಿಮ್ಮನ್ನ ಹೊರಗೆ ಹಾಕೋಕೂ ಮುಂಚೆ, ನೀವೇ ಚಿಕ್ಕ ನಷ್ಟದಲ್ಲಿ ಹೊರಗೆ ಬನ್ನಿ.",
+      "section": "Using leverage safely",
+      "on_screen": "2. ಯಾವಾಗಲೂ ಸ್ಟಾಪ್ ಲಾಸ್",
+      "broll_query": "safety helmet shield"
+    },
+    {
+      "text": "ಮೂರು. ಹೊಸಬರಾಗಿದ್ರೆ ಕಡಿಮೆ ಲೆವರೇಜ್ ಅಥವಾ ಲೆವರೇಜ್ ಇಲ್ಲದೇ ಶುರು ಮಾಡಿ. ಮೊದಲು ಕಲಿಯೋದು, ಆಮೇಲೆ ಗಳಿಸೋದು.",
+      "section": "Using leverage safely",
+      "on_screen": "3. ಕಡಿಮೆಯಿಂದ ಶುರು",
+      "broll_query": "safety helmet shield"
+    },
+    {
+      "text": "ಈ ರಿಸ್ಕ್ ಲೆಕ್ಕವನ್ನ ಮುಂದೆ ರಿಸ್ಕ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಭಾಗದಲ್ಲಿ ಪೂರ್ತಿ ಉದಾಹರಣೆಗಳ ಜೊತೆ ನೋಡೋಣ.",
+      "section": "Using leverage safely",
+      "on_screen": "",
+      "broll_query": "safety helmet shield"
+    },
+    {
+      "text": "ಸಾರಾಂಶ. ಲೆವರೇಜ್ ಅಂದ್ರೆ ಚಿಕ್ಕ ಹಣದಲ್ಲಿ ದೊಡ್ಡ ಟ್ರೇಡ್. ಮಾರ್ಜಿನ್ ಅಂದ್ರೆ ಅದಕ್ಕೆ ಲಾಕ್ ಆಗೋ ಗ್ಯಾರಂಟಿ ಹಣ.",
+      "section": "Summary",
+      "on_screen": "ಸಾರಾಂಶ",
+      "broll_query": "notebook summary checklist"
+    },
+    {
+      "text": "ಲೆವರೇಜ್ ಲಾಭ ನಷ್ಟ ಎರಡನ್ನೂ ದೊಡ್ಡದು ಮಾಡುತ್ತೆ. ಮಾರ್ಜಿನ್ ಕಾಲ್ ಬರೋಕೂ ಮುಂಚೆ ಸ್ಟಾಪ್ ಲಾಸ್ ನಿಮ್ಮನ್ನ ಉಳಿಸುತ್ತೆ.",
+      "section": "Summary",
+      "on_screen": "",
+      "broll_query": "notebook summary checklist"
+    },
+    {
+      "text": "ನಾಳೆ ಒಂದು ನಿಮಿಷದಲ್ಲಿ, ಮಾರ್ಕೆಟ್ ಆರ್ಡರ್, ಲಿಮಿಟ್ ಆರ್ಡರ್, ಸ್ಟಾಪ್ ಆರ್ಡರ್ ವ್ಯತ್ಯಾಸ. ಜೊತೆಯಾಗಿ ಕಲಿಯೋಣ. ಚಾನೆಲ್ ಫಾಲೋ ಮಾಡಿ.",
+      "section": "Summary",
+      "on_screen": "ನಾಳೆ: ಆರ್ಡರ್ ಟೈಪ್ಸ್",
+      "broll_query": "subscribe bell"
+    }
+  ],
+  "publish_date": "2027-01-03"
+}

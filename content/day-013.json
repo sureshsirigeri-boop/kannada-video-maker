@@ -1,0 +1,142 @@
+{
+  "day": 13,
+  "format": "long",
+  "title": "Timeframes ಸರಿಯಾಗಿ ಬಳಸೋದು ಹೇಗೆ? Top-Down Analysis in Kannada | Day 13",
+  "thumbnail_text": "TOP-DOWN · 3 TIMEFRAMES",
+  "description": "ಒಂದೇ ಸ್ಟಾಕ್ ಒಂದು ಚಾರ್ಟ್‌ನಲ್ಲಿ ಮೇಲೆ, ಇನ್ನೊಂದರಲ್ಲಿ ಕೆಳಗೆ ಯಾಕೆ ಕಾಣುತ್ತೆ? ಮೂರು ಟೈಮ್‌ಫ್ರೇಮ್ ಬಳಸೋ ಟಾಪ್ ಡೌನ್ ಅನಾಲಿಸಿಸ್ ಉದಾಹರಣೆ ಜೊತೆ.\nHow to use timeframes properly with top-down analysis, in Kannada: direction, key levels and entry timing across three timeframes, with an example. Day 13 of 100.\n#KannadaTrading #TopDownAnalysis #Timeframes #TechnicalAnalysis #ShareMarketKannada #SwingTrading",
+  "tags": [
+    "top down analysis kannada",
+    "multiple timeframe analysis",
+    "best timeframe for trading",
+    "timeframes explained kannada",
+    "swing trading kannada",
+    "intraday trading kannada",
+    "technical analysis kannada",
+    "share market kannada",
+    "trading for beginners kannada",
+    "ಟೈಮ್‌ಫ್ರೇಮ್"
+  ],
+  "segments": [
+    {
+      "text": "ಒಂದೇ ಸ್ಟಾಕ್. ಒಂದು ಚಾರ್ಟ್‌ನಲ್ಲಿ ಮೇಲೆ ಹೋಗ್ತಿದೆ, ಇನ್ನೊಂದರಲ್ಲಿ ಕೆಳಗೆ. ಯಾವುದು ಸರಿ?",
+      "section": "Hook",
+      "on_screen": "ಮೇಲೆ? ಕೆಳಗೆ?",
+      "broll_query": "two charts opposite direction"
+    },
+    {
+      "text": "ಎರಡೂ ಸರಿ. ಟೈಮ್‌ಫ್ರೇಮ್ ಬೇರೆ ಅಷ್ಟೇ. ಇವತ್ತು ಟೈಮ್‌ಫ್ರೇಮ್ ಸರಿಯಾಗಿ ಬಳಸೋ ಟಾಪ್ ಡೌನ್ ಅನಾಲಿಸಿಸ್ ಕಲಿಯೋಣ.",
+      "section": "Hook",
+      "on_screen": "ಟಾಪ್ ಡೌನ್ ಅನಾಲಿಸಿಸ್",
+      "broll_query": "map zoom city street"
+    },
+    {
+      "text": "ಇದು ಗೂಗಲ್ ಮ್ಯಾಪ್ ತರಹ. ಮೊದಲು ದೇಶ, ಆಮೇಲೆ ಊರು, ಕೊನೆಗೆ ರಸ್ತೆ. ಚಾರ್ಟ್‌ನಲ್ಲೂ ಹಾಗೇ.",
+      "section": "Hook",
+      "on_screen": "ದೇಶ → ಊರು → ರಸ್ತೆ",
+      "broll_query": "map zoom city street"
+    },
+    {
+      "text": "ಟೈಮ್‌ಫ್ರೇಮ್ ಅಂದ್ರೆ ಒಂದು ಕ್ಯಾಂಡಲ್ ಎಷ್ಟು ಸಮಯದ್ದು. ವೀಕ್ಲಿಯಲ್ಲಿ ಒಂದು ಕ್ಯಾಂಡಲ್ ಒಂದು ವಾರ. ಹದಿನೈದು ನಿಮಿಷದಲ್ಲಿ ಹದಿನೈದು ನಿಮಿಷ.",
+      "section": "What timeframes show",
+      "on_screen": "",
+      "broll_query": "calendar clock time"
+    },
+    {
+      "text": "ದೊಡ್ಡ ಟೈಮ್‌ಫ್ರೇಮ್ ದೊಡ್ಡ ಚಿತ್ರ ತೋರಿಸುತ್ತೆ. ಚಿಕ್ಕದು ಸಣ್ಣ ಅಲೆಗಳನ್ನ ತೋರಿಸುತ್ತೆ. ಚಿಕ್ಕ ಟೈಮ್‌ಫ್ರೇಮ್‌ನಲ್ಲಿ ಗದ್ದಲ ಜಾಸ್ತಿ.",
+      "section": "What timeframes show",
+      "on_screen": "ದೊಡ್ಡದು = ದಿಕ್ಕು · ಚಿಕ್ಕದು = ಗದ್ದಲ",
+      "broll_query": "calendar clock time"
+    },
+    {
+      "text": "ಹೊಸಬರು ಮಾಡೋ ತಪ್ಪು, ಒಂದು ನಿಮಿಷದ ಚಾರ್ಟ್ ಮಾತ್ರ ನೋಡೋದು. ದೊಡ್ಡ ಟ್ರೆಂಡ್ ವಿರುದ್ಧ ಟ್ರೇಡ್ ಮಾಡಿ ನಷ್ಟ ಆಗುತ್ತೆ.",
+      "section": "What timeframes show",
+      "on_screen": "",
+      "broll_query": "fast moving one minute chart"
+    },
+    {
+      "text": "ಟಾಪ್ ಡೌನ್ ಅಂದ್ರೆ ಮೂರು ಟೈಮ್‌ಫ್ರೇಮ್. ಮೊದಲು ದೊಡ್ಡದು, ಆಮೇಲೆ ಮಧ್ಯದ್ದು, ಕೊನೆಗೆ ಚಿಕ್ಕದು.",
+      "section": "The three-step method",
+      "on_screen": "ದೊಡ್ಡದು → ಮಧ್ಯ → ಚಿಕ್ಕದು",
+      "broll_query": "three screens charts"
+    },
+    {
+      "text": "ದೊಡ್ಡ ಟೈಮ್‌ಫ್ರೇಮ್ ದಿಕ್ಕು ಹೇಳುತ್ತೆ. ಮೇಲೆ ಹೋಗ್ತಿದೆಯಾ, ಕೆಳಗೆ ಹೋಗ್ತಿದೆಯಾ, ಅಥವಾ ಪಕ್ಕಕ್ಕೆ.",
+      "section": "The three-step method",
+      "on_screen": "1. ದಿಕ್ಕು",
+      "broll_query": "three screens charts"
+    },
+    {
+      "text": "ಮಧ್ಯದ ಟೈಮ್‌ಫ್ರೇಮ್ ಮುಖ್ಯ ಮಟ್ಟಗಳನ್ನ ತೋರಿಸುತ್ತೆ. ಎಲ್ಲಿ ಬೆಲೆ ನಿಲ್ತಿದೆ, ಎಲ್ಲಿ ತಿರುಗ್ತಿದೆ.",
+      "section": "The three-step method",
+      "on_screen": "2. ಮಟ್ಟಗಳು",
+      "broll_query": "three screens charts"
+    },
+    {
+      "text": "ಚಿಕ್ಕ ಟೈಮ್‌ಫ್ರೇಮ್ ಎಂಟ್ರಿ ಸಮಯ ಹೇಳುತ್ತೆ. ದೊಡ್ಡ ದಿಕ್ಕಿನ ಜೊತೆ, ಮುಖ್ಯ ಮಟ್ಟದ ಹತ್ತಿರ ಮಾತ್ರ ಎಂಟ್ರಿ.",
+      "section": "The three-step method",
+      "on_screen": "3. ಎಂಟ್ರಿ ಸಮಯ",
+      "broll_query": "three screens charts"
+    },
+    {
+      "text": "ನಿಮ್ಮ ಶೈಲಿಗೆ ತಕ್ಕ ಜೋಡಿ ಆರಿಸಿ. ಸ್ವಿಂಗ್ ಟ್ರೇಡರ್ ಆಗಿದ್ರೆ ವೀಕ್ಲಿ, ಡೈಲಿ, ಮತ್ತು ನಾಲ್ಕು ಗಂಟೆ.",
+      "section": "Picking your set",
+      "on_screen": "ಸ್ವಿಂಗ್: ವೀಕ್ಲಿ · ಡೈಲಿ · 4 ಗಂಟೆ",
+      "broll_query": "trader planning notebook chart"
+    },
+    {
+      "text": "ಇಂಟ್ರಾಡೇ ಟ್ರೇಡರ್ ಆಗಿದ್ರೆ ಡೈಲಿ, ಒಂದು ಗಂಟೆ, ಮತ್ತು ಹದಿನೈದು ನಿಮಿಷ. ಸ್ಥೂಲವಾಗಿ ಪ್ರತಿ ಹಂತ ನಾಲ್ಕರಿಂದ ಆರು ಪಟ್ಟು ಚಿಕ್ಕದು.",
+      "section": "Picking your set",
+      "on_screen": "ಇಂಟ್ರಾಡೇ: ಡೈಲಿ · 1 ಗಂಟೆ · 15 ನಿಮಿಷ",
+      "broll_query": "trader planning notebook chart"
+    },
+    {
+      "text": "ಒಂದು ಸಲ ಆರಿಸಿದ ಮೇಲೆ ಅದನ್ನೇ ಪಾಲಿಸಿ. ಪ್ರತಿ ಟ್ರೇಡ್‌ಗೂ ಟೈಮ್‌ಫ್ರೇಮ್ ಬದಲಾಯಿಸೋದು ಗೊಂದಲದ ದಾರಿ.",
+      "section": "Picking your set",
+      "on_screen": "",
+      "broll_query": "trader planning notebook chart"
+    },
+    {
+      "text": "ಒಂದು ಉದಾಹರಣೆ. ಡೈಲಿ ಚಾರ್ಟ್‌ನಲ್ಲಿ ಸ್ಟಾಕ್ ಸ್ಪಷ್ಟವಾಗಿ ಮೇಲೆ ಹೋಗ್ತಿದೆ. ದಿಕ್ಕು ಮೇಲೆ.",
+      "section": "Example walk-through",
+      "on_screen": "ಡೈಲಿ: ಮೇಲೆ",
+      "broll_query": "candlestick chart example uptrend pullback"
+    },
+    {
+      "text": "ಒಂದು ಗಂಟೆಯ ಚಾರ್ಟ್‌ನಲ್ಲಿ ಬೆಲೆ ಹಿಂದಿನ ಒಂದು ಮಟ್ಟಕ್ಕೆ ಇಳಿದು ಬರ್ತಿದೆ. ಅದು ಸಪೋರ್ಟ್ ಆಗಿ ಕೆಲಸ ಮಾಡಬಹುದು.",
+      "section": "Example walk-through",
+      "on_screen": "1 ಗಂಟೆ: ಸಪೋರ್ಟ್ ಹತ್ತಿರ",
+      "broll_query": "candlestick chart example uptrend pullback"
+    },
+    {
+      "text": "ಹದಿನೈದು ನಿಮಿಷದಲ್ಲಿ ಆ ಮಟ್ಟದ ಹತ್ತಿರ ಬೆಲೆ ತಿರುಗೋ ಲಕ್ಷಣ ತೋರಿಸಿದ್ರೆ, ಅದೇ ಎಂಟ್ರಿ ಯೋಚಿಸೋ ಜಾಗ. ಸ್ಟಾಪ್ ಲಾಸ್ ಆ ಮಟ್ಟದ ಕೆಳಗೆ.",
+      "section": "Example walk-through",
+      "on_screen": "15 ನಿಮಿಷ: ತಿರುಗೋ ಲಕ್ಷಣ",
+      "broll_query": "candlestick chart example uptrend pullback"
+    },
+    {
+      "text": "ಮೂರೂ ಒಂದೇ ಕಡೆ ತೋರಿಸಿದಾಗ ಮಾತ್ರ ಯೋಚಿಸಿ. ಇಲ್ಲದಿದ್ರೆ ಕಾಯೋದೇ ಒಳ್ಳೆ ಟ್ರೇಡ್.",
+      "section": "Example walk-through",
+      "on_screen": "ಮೂರೂ ಒಪ್ಪಿದಾಗ ಮಾತ್ರ",
+      "broll_query": "candlestick chart example uptrend pullback"
+    },
+    {
+      "text": "ಸಾರಾಂಶ. ದೊಡ್ಡ ಟೈಮ್‌ಫ್ರೇಮ್ ದಿಕ್ಕು, ಮಧ್ಯದ್ದು ಮಟ್ಟಗಳು, ಚಿಕ್ಕದು ಎಂಟ್ರಿ ಸಮಯ. ಒಂದೇ ಸೆಟ್ ಆರಿಸಿ, ಅದನ್ನೇ ಪಾಲಿಸಿ.",
+      "section": "Summary",
+      "on_screen": "ಸಾರಾಂಶ",
+      "broll_query": "notebook summary checklist"
+    },
+    {
+      "text": "ಹೋಮ್‌ವರ್ಕ್. ನಿಮ್ಮ ವಾಚ್‌ಲಿಸ್ಟ್‌ನ ಒಂದು ಸ್ಟಾಕ್ ಅನ್ನು ಈ ಮೂರು ಟೈಮ್‌ಫ್ರೇಮ್‌ನಲ್ಲಿ ನೋಡಿ, ದಿಕ್ಕು ಬರೆದಿಡಿ.",
+      "section": "Summary",
+      "on_screen": "ಹೋಮ್‌ವರ್ಕ್",
+      "broll_query": "notebook summary checklist"
+    },
+    {
+      "text": "ನಾಳೆ, ಸಪೋರ್ಟ್ ಮತ್ತು ರೆಸಿಸ್ಟೆನ್ಸ್ ಲೈನ್ ಎಳೆಯೋದು ಹೇಗೆ. ಜೊತೆಯಾಗಿ ಕಲಿಯೋಣ. ಫಾಲೋ ಮಾಡಿ.",
+      "section": "Summary",
+      "on_screen": "ನಾಳೆ: ಸಪೋರ್ಟ್ & ರೆಸಿಸ್ಟೆನ್ಸ್",
+      "broll_query": "subscribe bell"
+    }
+  ],
+  "publish_date": "2027-01-08"
+}

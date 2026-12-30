@@ -1,0 +1,56 @@
+{
+  "day": 9,
+  "format": "short",
+  "title": "Market, Limit, Stop Order ವ್ಯತ್ಯಾಸ 60 ಸೆಕೆಂಡ್‌ನಲ್ಲಿ #shorts",
+  "thumbnail_text": "MARKET vs LIMIT vs STOP",
+  "description": "ಮಾರ್ಕೆಟ್ ಆರ್ಡರ್, ಲಿಮಿಟ್ ಆರ್ಡರ್ ಮತ್ತು ಸ್ಟಾಪ್ ಆರ್ಡರ್ ಯಾವಾಗ ಬಳಸಬೇಕು, ಒಂದೇ ನಿಮಿಷದಲ್ಲಿ.\nMarket vs limit vs stop orders explained in Kannada, and when to use each. Day 9 of 100.\n#shorts #KannadaTrading #OrderTypes #LimitOrder #StopLoss #ShareMarketKannada",
+  "tags": [
+    "market order limit order kannada",
+    "stop order explained",
+    "order types trading",
+    "stop loss order kannada",
+    "trading basics kannada",
+    "kannada shorts",
+    "share market kannada",
+    "ಆರ್ಡರ್ ಟೈಪ್ಸ್"
+  ],
+  "segments": [
+    {
+      "text": "ಮೂರು ಆರ್ಡರ್, ಮೂರು ಕೆಲಸ. ಹಣ್ಣಿನ ಅಂಗಡಿ ಉದಾಹರಣೆ ನೋಡಿ.",
+      "section": "",
+      "on_screen": "",
+      "broll_query": "fruit market vendor"
+    },
+    {
+      "text": "ಮಾರ್ಕೆಟ್ ಆರ್ಡರ್ ಅಂದ್ರೆ ಈಗ ಇರೋ ಬೆಲೆಗೆ ತಕ್ಷಣ ಕೊಡಿ. ವೇಗ ಸಿಗುತ್ತೆ, ಆದರೆ ಬೆಲೆ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಕಡಿಮೆ ಆಗಬಹುದು.",
+      "section": "",
+      "on_screen": "MARKET = ತಕ್ಷಣ",
+      "broll_query": "trading app order screen"
+    },
+    {
+      "text": "ಲಿಮಿಟ್ ಆರ್ಡರ್ ಅಂದ್ರೆ ನಾನು ಹೇಳಿದ ಬೆಲೆಗೆ ಅಥವಾ ಅದಕ್ಕಿಂತ ಒಳ್ಳೆ ಬೆಲೆಗೆ ಮಾತ್ರ ಕೊಡಿ. ಬೆಲೆ ಸಿಗುತ್ತೆ, ಆದರೆ ಆರ್ಡರ್ ಆಗದೇ ಇರಬಹುದು.",
+      "section": "",
+      "on_screen": "LIMIT = ನನ್ನ ಬೆಲೆ",
+      "broll_query": "trading app order screen"
+    },
+    {
+      "text": "ಸ್ಟಾಪ್ ಆರ್ಡರ್ ಅಂದ್ರೆ ಬೆಲೆ ಈ ಮಟ್ಟ ಮುಟ್ಟಿದ್ರೆ ಮಾತ್ರ ಆರ್ಡರ್ ಹಾಕಿ. ಹೆಚ್ಚಾಗಿ ನಷ್ಟ ಮಿತಿಗೊಳಿಸೋ ಸ್ಟಾಪ್ ಲಾಸ್‌ಗೆ ಬಳಸ್ತೀವಿ.",
+      "section": "",
+      "on_screen": "STOP = ಮಟ್ಟ ಮುಟ್ಟಿದಾಗ",
+      "broll_query": "trading app order screen"
+    },
+    {
+      "text": "ಸಿಂಪಲ್ ನಿಯಮ. ಎಂಟ್ರಿಗೆ ಲಿಮಿಟ್, ರಕ್ಷಣೆಗೆ ಸ್ಟಾಪ್, ತುರ್ತು ಹೊರಗೆ ಬರೋಕೆ ಮಾರ್ಕೆಟ್.",
+      "section": "",
+      "on_screen": "",
+      "broll_query": "trading app order screen"
+    },
+    {
+      "text": "ನಾಳೆ, ಸರಿಯಾದ ಬ್ರೋಕರ್ ಆಯ್ಕೆ ಮಾಡೋದು ಹೇಗೆ. ಫಾಲೋ ಮಾಡಿ.",
+      "section": "",
+      "on_screen": "",
+      "broll_query": "subscribe bell"
+    }
+  ],
+  "publish_date": "2027-01-04"
+}

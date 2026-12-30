@@ -1,0 +1,166 @@
+{
+  "day": 11,
+  "format": "long",
+  "title": "TradingView Tutorial in Kannada | Beginners ಗೆ ಪೂರ್ತಿ ಗೈಡ್ (Free Plan) | Day 11",
+  "thumbnail_text": "TRADINGVIEW ಕಲಿಯಿರಿ · FREE",
+  "description": "ಟ್ರೇಡಿಂಗ್‌ವ್ಯೂ ಉಚಿತ ಪ್ಲಾನ್ ಬಳಸಿ ಚಾರ್ಟ್ ತೆರೆಯೋದು, ಟೈಮ್‌ಫ್ರೇಮ್, ಇಂಡಿಕೇಟರ್ಸ್, ಡ್ರಾಯಿಂಗ್ ಟೂಲ್ಸ್, ವಾಚ್‌ಲಿಸ್ಟ್ ಮತ್ತು ಅಲರ್ಟ್ ಎಲ್ಲವನ್ನೂ ಶೂನ್ಯದಿಂದ ಕಲಿಯೋಣ.\nComplete TradingView tutorial for beginners in Kannada, using only the free plan: charts, timeframes, indicators, drawing tools, watchlist and alerts. Day 11 of 100.\n#KannadaTrading #TradingView #ChartAnalysis #TechnicalAnalysis #ShareMarketKannada #TradingForBeginners",
+  "tags": [
+    "tradingview tutorial kannada",
+    "how to use tradingview",
+    "tradingview for beginners",
+    "tradingview free plan",
+    "chart analysis kannada",
+    "technical analysis kannada",
+    "share market kannada",
+    "tradingview alerts",
+    "trading for beginners kannada",
+    "ಟ್ರೇಡಿಂಗ್‌ವ್ಯೂ"
+  ],
+  "segments": [
+    {
+      "text": "ಚಾರ್ಟ್ ಓದೋಕೆ ಕಲಿತ್ವಿ. ಈಗ ಚಾರ್ಟ್ ಎಲ್ಲಿ ನೋಡೋದು? ಹೆಚ್ಚಿನ ಟ್ರೇಡರ್ಸ್ ಬಳಸೋ ಉಚಿತ ವೆಬ್‌ಸೈಟ್ ಟ್ರೇಡಿಂಗ್‌ವ್ಯೂ.",
+      "section": "Hook",
+      "on_screen": "TradingView · ಉಚಿತ",
+      "broll_query": "tradingview chart screen laptop"
+    },
+    {
+      "text": "ಇವತ್ತು ಶೂನ್ಯದಿಂದ ಶುರು ಮಾಡಿ, ಚಾರ್ಟ್ ತೆರೆಯೋದು, ಟೈಮ್‌ಫ್ರೇಮ್, ಇಂಡಿಕೇಟರ್, ಡ್ರಾಯಿಂಗ್ ಟೂಲ್ಸ್, ವಾಚ್‌ಲಿಸ್ಟ್ ಎಲ್ಲಾ ನೋಡೋಣ.",
+      "section": "Hook",
+      "on_screen": "",
+      "broll_query": "tradingview chart screen laptop"
+    },
+    {
+      "text": "ನೆನಪಿಡಿ, ನಾನು ಇದರ ಪ್ರಚಾರ ಮಾಡ್ತಿಲ್ಲ. ಉಚಿತ ಪ್ಲಾನ್ ಸಾಕು. ಯಾವುದೇ ಪೇಯ್ಡ್ ಪ್ಲಾನ್ ಬೇಕಾಗಿಲ್ಲ.",
+      "section": "Hook",
+      "on_screen": "ಉಚಿತ ಪ್ಲಾನ್ ಸಾಕು",
+      "broll_query": "tradingview chart screen laptop"
+    },
+    {
+      "text": "ಮೊದಲು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಟ್ರೇಡಿಂಗ್‌ವ್ಯೂ ವೆಬ್‌ಸೈಟ್ ತೆರೆಯಿರಿ. ನಿಮ್ಮ ಇಮೇಲ್ ಜೊತೆ ಉಚಿತ ಅಕೌಂಟ್ ಮಾಡಿ. ಮೊಬೈಲ್ ಆ್ಯಪ್ ಕೂಡ ಇದೆ.",
+      "section": "Getting started",
+      "on_screen": "ಹಂತ 1: ಉಚಿತ ಅಕೌಂಟ್",
+      "broll_query": "web browser sign up page"
+    },
+    {
+      "text": "ಮೇಲೆ ಇರೋ ಸರ್ಚ್ ಬಾರ್‌ನಲ್ಲಿ ಸ್ಟಾಕ್ ಅಥವಾ ಇಂಡೆಕ್ಸ್ ಹೆಸರು ಟೈಪ್ ಮಾಡಿ. ಉದಾಹರಣೆಗೆ ನಿಫ್ಟಿ.",
+      "section": "Getting started",
+      "on_screen": "ಹಂತ 2: ಸರ್ಚ್",
+      "broll_query": "web browser sign up page"
+    },
+    {
+      "text": "ಆಮೇಲೆ ಫುಲ್ ಫೀಚರ್ಡ್ ಚಾರ್ಟ್ ಬಟನ್ ಒತ್ತಿ. ಇದೇ ನಮ್ಮ ಮುಖ್ಯ ಕೆಲಸದ ಜಾಗ.",
+      "section": "Getting started",
+      "on_screen": "ಹಂತ 3: ಫುಲ್ ಚಾರ್ಟ್",
+      "broll_query": "web browser sign up page"
+    },
+    {
+      "text": "ಸ್ಕ್ರೀನ್ ಅನ್ನು ನಾಲ್ಕು ಭಾಗ ಅಂತ ನೆನಪಿಡಿ. ಮಧ್ಯದಲ್ಲಿ ಚಾರ್ಟ್. ಮೇಲೆ ಟಾಪ್ ಟೂಲ್‌ಬಾರ್. ಎಡಗಡೆ ಡ್ರಾಯಿಂಗ್ ಟೂಲ್ಸ್. ಬಲಗಡೆ ವಾಚ್‌ಲಿಸ್ಟ್.",
+      "section": "The screen layout",
+      "on_screen": "ಚಾರ್ಟ್ · ಮೇಲೆ · ಎಡ · ಬಲ",
+      "broll_query": "chart interface toolbar"
+    },
+    {
+      "text": "ಮೌಸ್ ಸ್ಕ್ರೋಲ್ ಮಾಡಿದ್ರೆ ಚಾರ್ಟ್ ಜೂಮ್ ಆಗುತ್ತೆ. ಹಿಡಿದು ಎಳೆದ್ರೆ ಹಿಂದಿನ ದಿನಗಳಿಗೆ ಹೋಗಬಹುದು.",
+      "section": "The screen layout",
+      "on_screen": "",
+      "broll_query": "chart interface toolbar"
+    },
+    {
+      "text": "ಬಲಗಡೆ ಬೆಲೆಯ ಸ್ಕೇಲ್, ಕೆಳಗೆ ಸಮಯದ ಸ್ಕೇಲ್. ನಾವು ದಿನ ಮೂರು ಕಲಿತ ಕ್ಯಾಂಡಲ್‌ಗಳು ಇಲ್ಲಿ ಕಾಣ್ತವೆ.",
+      "section": "The screen layout",
+      "on_screen": "",
+      "broll_query": "candlestick chart close up"
+    },
+    {
+      "text": "ಟಾಪ್ ಟೂಲ್‌ಬಾರ್‌ನಲ್ಲಿ ಟೈಮ್‌ಫ್ರೇಮ್ ಬದಲಾಯಿಸಬಹುದು. ಒಂದು ನಿಮಿಷ, ಹದಿನೈದು ನಿಮಿಷ, ಒಂದು ಗಂಟೆ, ಒಂದು ದಿನ.",
+      "section": "Timeframes and chart type",
+      "on_screen": "ಟೈಮ್‌ಫ್ರೇಮ್",
+      "broll_query": "timeframe buttons chart"
+    },
+    {
+      "text": "ಪ್ರತಿ ಕ್ಯಾಂಡಲ್ ಆ ಸಮಯದ ಕಥೆ. ಡೈಲಿ ಚಾರ್ಟ್‌ನಲ್ಲಿ ಒಂದು ಕ್ಯಾಂಡಲ್ ಒಂದು ದಿನ. ಹೊಸಬರು ಡೈಲಿ ಮತ್ತು ಒಂದು ಗಂಟೆಯಿಂದ ಶುರು ಮಾಡೋದು ಒಳ್ಳೇದು.",
+      "section": "Timeframes and chart type",
+      "on_screen": "",
+      "broll_query": "timeframe buttons chart"
+    },
+    {
+      "text": "ಪಕ್ಕದಲ್ಲೇ ಚಾರ್ಟ್ ಟೈಪ್ ಬಟನ್. ಲೈನ್, ಬಾರ್, ಕ್ಯಾಂಡಲ್. ನಾವು ಕ್ಯಾಂಡಲ್‌ಸ್ಟಿಕ್ ಇಟ್ಟುಕೊಳ್ಳೋಣ.",
+      "section": "Timeframes and chart type",
+      "on_screen": "",
+      "broll_query": "timeframe buttons chart"
+    },
+    {
+      "text": "ಟಾಪ್ ಟೂಲ್‌ಬಾರ್‌ನಲ್ಲಿ ಇಂಡಿಕೇಟರ್ಸ್ ಬಟನ್ ಇದೆ. ಅಲ್ಲಿ ಮೂವಿಂಗ್ ಆವರೇಜ್, ಆರ್ ಎಸ್ ಐ ತರಹದ ಸಾವಿರಾರು ಇಂಡಿಕೇಟರ್ಸ್ ಸಿಗ್ತವೆ.",
+      "section": "Indicators",
+      "on_screen": "ಇಂಡಿಕೇಟರ್ಸ್",
+      "broll_query": "indicator moving average line chart"
+    },
+    {
+      "text": "ಉಚಿತ ಪ್ಲಾನ್‌ನಲ್ಲಿ ಒಂದು ಚಾರ್ಟ್‌ಗೆ ಕೆಲವು ಇಂಡಿಕೇಟರ್ಸ್ ಮಾತ್ರ ಹಾಕಬಹುದು. ಅದು ಒಳ್ಳೇದೇ. ಜಾಸ್ತಿ ಇಂಡಿಕೇಟರ್ ಗೊಂದಲ ಮಾತ್ರ ಕೊಡುತ್ತೆ.",
+      "section": "Indicators",
+      "on_screen": "ಕಡಿಮೆ = ಸ್ಪಷ್ಟ",
+      "broll_query": "indicator moving average line chart"
+    },
+    {
+      "text": "ಇಂಡಿಕೇಟರ್ಸ್ ಬಗ್ಗೆ ಮುಂದೆ ಒಂದು ಪೂರ್ತಿ ಭಾಗ ಇದೆ. ಈಗ ಚಾರ್ಟ್ ಸ್ವಚ್ಛವಾಗಿ ಇಡೋಣ.",
+      "section": "Indicators",
+      "on_screen": "",
+      "broll_query": "indicator moving average line chart"
+    },
+    {
+      "text": "ಎಡಗಡೆ ಡ್ರಾಯಿಂಗ್ ಟೂಲ್ಸ್. ಮುಖ್ಯವಾದವು ಮೂರು. ಟ್ರೆಂಡ್ ಲೈನ್, ಹಾರಿಜಾಂಟಲ್ ಲೈನ್, ಮತ್ತು ರೆಕ್ಟ್ಯಾಂಗಲ್.",
+      "section": "Drawing tools",
+      "on_screen": "ಟ್ರೆಂಡ್ ಲೈನ್ · ಹಾರಿಜಾಂಟಲ್ · ಬಾಕ್ಸ್",
+      "broll_query": "drawing trendline on chart"
+    },
+    {
+      "text": "ಹಾರಿಜಾಂಟಲ್ ಲೈನ್‌ನಿಂದ ಸಪೋರ್ಟ್ ರೆಸಿಸ್ಟೆನ್ಸ್ ಗುರುತಿಸ್ತೀವಿ. ಇದನ್ನ ದಿನ ಹದಿನಾಲ್ಕರಲ್ಲಿ ವಿವರವಾಗಿ ಕಲಿಯೋಣ.",
+      "section": "Drawing tools",
+      "on_screen": "",
+      "broll_query": "drawing trendline on chart"
+    },
+    {
+      "text": "ಲೈನ್ ಮೇಲೆ ಡಬಲ್ ಕ್ಲಿಕ್ ಮಾಡಿದ್ರೆ ಬಣ್ಣ, ದಪ್ಪ ಬದಲಾಯಿಸಬಹುದು. ಬೇಡ ಅಂದ್ರೆ ಡಿಲೀಟ್ ಒತ್ತಿ.",
+      "section": "Drawing tools",
+      "on_screen": "",
+      "broll_query": "drawing trendline on chart"
+    },
+    {
+      "text": "ಬಲಗಡೆ ವಾಚ್‌ಲಿಸ್ಟ್. ನೀವು ದಿನಾ ನೋಡೋ ಸ್ಟಾಕ್ಸ್ ಅಥವಾ ಇಂಡೆಕ್ಸ್ ಅನ್ನು ಇಲ್ಲಿ ಸೇರಿಸಿ. ಒಂದು ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಚಾರ್ಟ್ ಬದಲಾಗುತ್ತೆ.",
+      "section": "Watchlist and alerts",
+      "on_screen": "ವಾಚ್‌ಲಿಸ್ಟ್",
+      "broll_query": "watchlist alert bell phone"
+    },
+    {
+      "text": "ಅಲಾರ್ಮ್ ಗಡಿಯಾರದ ಐಕಾನ್‌ನಿಂದ ಅಲರ್ಟ್ ಹಾಕಬಹುದು. ಬೆಲೆ ನಿಮ್ಮ ಮಟ್ಟ ಮುಟ್ಟಿದಾಗ ಫೋನ್‌ಗೆ ಸಂದೇಶ ಬರುತ್ತೆ. ದಿನವಿಡೀ ಸ್ಕ್ರೀನ್ ನೋಡ್ತಾ ಕೂರಬೇಕಿಲ್ಲ.",
+      "section": "Watchlist and alerts",
+      "on_screen": "ಅಲರ್ಟ್ = ಸಮಯ ಉಳಿತಾಯ",
+      "broll_query": "watchlist alert bell phone"
+    },
+    {
+      "text": "ಕೊನೆಯದಾಗಿ, ನಿಮ್ಮ ಚಾರ್ಟ್ ಸೆಟಪ್ ಅನ್ನು ಸೇವ್ ಮಾಡಿ. ಮುಂದಿನ ಸಲ ತೆರೆದಾಗ ಎಲ್ಲಾ ಹಾಗೇ ಇರುತ್ತೆ.",
+      "section": "Watchlist and alerts",
+      "on_screen": "",
+      "broll_query": "save button click"
+    },
+    {
+      "text": "ಸಾರಾಂಶ. ಉಚಿತ ಅಕೌಂಟ್, ಸರ್ಚ್, ಫುಲ್ ಚಾರ್ಟ್. ಟೈಮ್‌ಫ್ರೇಮ್, ಕ್ಯಾಂಡಲ್, ಕೆಲವೇ ಇಂಡಿಕೇಟರ್ಸ್, ಮೂರು ಡ್ರಾಯಿಂಗ್ ಟೂಲ್ಸ್, ವಾಚ್‌ಲಿಸ್ಟ್ ಮತ್ತು ಅಲರ್ಟ್.",
+      "section": "Summary",
+      "on_screen": "ಸಾರಾಂಶ",
+      "broll_query": "notebook summary checklist"
+    },
+    {
+      "text": "ಹೋಮ್‌ವರ್ಕ್. ಇವತ್ತೇ ಒಂದು ಅಕೌಂಟ್ ಮಾಡಿ, ನಿಮಗೆ ಇಷ್ಟವಾದ ಐದು ಸ್ಟಾಕ್ಸ್ ವಾಚ್‌ಲಿಸ್ಟ್‌ಗೆ ಸೇರಿಸಿ.",
+      "section": "Summary",
+      "on_screen": "ಹೋಮ್‌ವರ್ಕ್",
+      "broll_query": "notebook summary checklist"
+    },
+    {
+      "text": "ನಾಳೆ ಒಂದು ನಿಮಿಷದಲ್ಲಿ, ಸ್ವಚ್ಛವಾದ ಚಾರ್ಟ್ ಸೆಟಪ್. ಜೊತೆಯಾಗಿ ಕಲಿಯೋಣ. ಫಾಲೋ ಮಾಡಿ.",
+      "section": "Summary",
+      "on_screen": "ನಾಳೆ: ಕ್ಲೀನ್ ಚಾರ್ಟ್",
+      "broll_query": "subscribe bell"
+    }
+  ],
+  "publish_date": "2027-01-06"
+}
